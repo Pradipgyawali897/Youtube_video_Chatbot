@@ -4,10 +4,13 @@ A powerful, Retrieval-Augmented Generation (RAG) powered tool that allows you to
 
 ## ✨ Features
 
-- **Transcript Extraction**: Automatically fetches captions from YouTube videos (supports multiple languages).
-- **Semantic Search**: Uses local vector storage (FAISS) and high-quality embeddings (`BAAI/bge-base-en-v1.5`) for fast, relevant context retrieval.
-- **Intelligent Q&A**: Powered by **DeepSeek V3** via HuggingFace for accurate summarization and factual question-answering.
-- **Strict Grounding**: The AI is instructed to answer *only* based on the video context, preventing hallucinations.
+- **Full URL Support**: Simply paste any YouTube link; no more hunting for Video IDs.
+- **Video Metadata**: Automatically displays video title and author information.
+- **Conversational Memory**: Remembers your previous questions for a natural, back-and-forth chat experience.
+- **Transcript Extraction**: Automatically fetches captions (supports multiple languages).
+- **Semantic Search**: Powered by FAISS and `BAAI/bge-base-en-v1.5` embeddings.
+- **Auto-Export**: Saves your chat history and analysis to a Markdown file.
+- **DeepSeek V3**: State-of-the-market LLM for high-accuracy reasoning.
 
 ## 🛠️ Tech Stack
 
